@@ -1,3 +1,8 @@
+## ▶ [Open the live prototype](https://ujjwalbansall.github.io/Swiggy/)
+
+Works in any browser, on phone or laptop. Nothing to install.
+
+
 # Swiggy Campus prototype
 
 A clickable phone prototype by Team Secret Sauce (Astha, Muskan Misra, Rohil Baruah, Ujjwal Bansal), DMS IIT Delhi, for Swiggy's Food for Thought 2.0.
